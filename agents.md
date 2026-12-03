@@ -939,7 +939,7 @@ I want to make sure I understand everything that's happened in this change. Give
 Для снижения себестоимости токенов, осуществляется специализация оборудования - AI Silicon, которое начинает разделяться на две группы: GPU для обучения и процессоры для инференса (для запуска обученных моделей). Примеры custom silicon для инференса:
 
 - Jalapeno от OpenAI
-- Cerebras (WSE-2 / WSE-3)
+- Cerebras (WSE-2 / WSE-3). Сотни тысяч ядер на одном чипе. Огромная быстрая SRAM память прямо на чипе. Специализированная программная среда
 - Azure Maia 100 / Cobalt 100 от Microsoft
 - TPU v6e (Trillium) / Axion от Google
 - AWS Inferentia / AWS Trainium от Amazon

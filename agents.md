@@ -403,15 +403,14 @@ npm install -g @opencode/cli
         "apiKey": "chad-fa0...3ebdaa4"
       },
       "models": {
-        "gpt-5.6-terra": { "name": "GPT 5.6 Terra (272/1632 руб)" },
-        "gpt-5.6-luna": { "name": "GPT 5.6 LUNA (27/163 руб)" },
-        "gpt-5-nano": { "name": "GPT 5.6 Nano (7/54 руб)" },
-        "gemini-3.8-flash": { "name": "Gemini 3.8 Flash (204/1020 руб)" },
-        "deepseek-v4-flash": { "name": "DeepSeek V4 Flash (19/38 руб)" },
-        "qwen3.8 MAX": { "name": "QWEN 3.8 MAX (224/673 руб)" },
-        "glm-5.2": { "name": "GLM 5.2 (133/418 руб)" },
-        "kimi-k3": { "name": "Kimi K3 (408/2040 руб)" },
-        "grok-4.6": { "name": "GROK 4.6 (272/816 руб)" },
+        "gpt-6.1-terra": { "name": "GPT 6.1 Terra (136/680 руб)" },
+        "gpt-6-luna": { "name": "GPT 6 LUNA (17/68 руб)" },
+        "gemini-4-hydrogen": { "name": "Gemini 4 Hydrogen (204/1020 руб)" },
+        "deepseek-v4.1-flash": { "name": "DeepSeek V4.1 Flash (17/65 руб)" },
+        "qwen3.8-flash": { "name": "QWEN 3.8 Flash (15/52 руб)" },
+        "glm-5.3-flash": { "name": "GLM 5.3 Flash (6/56 руб)" },
+        "kimi-k3.1-pro": { "name": "Kimi K3.1 PRO (272/1360 руб)" },
+        "amazon-ergo-1.0": { "name": "Amazon Ergo 1.0 (136/408 руб)" },
       }
     }
   }

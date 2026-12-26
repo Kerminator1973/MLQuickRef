@@ -476,13 +476,13 @@ Set-Content -Path "$env:APPDATA\opencode\zvenoai.key" -Value "chad-fa0...3ebdaa4
         "apiKey": "sk-Jn...9inM"
       },
       "models": {
-        "tencent/hy4-preview": { "name": "Tencent hy4 - 160/460 руб" },
         "~z-ai/glm-flash-latest": { "name": "GLM Flash Latest - 14/45 руб" },
-        "qwen/qwen3.8-flash": { "name": "Qwen 3.8 Flash - 28/90 руб" },
-        "meta/muse-spark-1.2-contributor": { "name": "Muse Spark 1.2 - 18/36 руб" },
-        "deepseek/deepseek-v4-pro-0813": { "name": "DeepSeek V4 Pro 0813 - 220/650 руб" },
         "~deepseek/deepseek-v4-flash-latest": { "name": "DeepSeek V4 Flash Latest - 12/44 руб"},
-        "xiaomi/mimo-v2.6-flash": { "name": "MiMo V2.6 Flash - 14/30 руб"}
+        "qwen/qwen3.8-flash": { "name": "Qwen 3.8 Flash - 28/90 руб" },
+        "moonshotai/kimi-k3.2-flash": { "name": "Kimi K3.2 Flash - 58/231 руб"},
+        "xiaomi/mimo-v2.6-flash": { "name": "MiMo V2.6 Flash - 14/30 руб"},
+        "deepseek/deepseek-v4-pro-0813": { "name": "DeepSeek V4 Pro 0813 - 220/650 руб" },
+        "meta/muse-spark-1.2-contributor": { "name": "Muse Spark 1.2 - 18/36 руб" },
       }
     }
   }

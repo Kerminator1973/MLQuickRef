@@ -456,7 +456,7 @@ Set-Content -Path "$env:APPDATA\opencode\zvenoai.key" -Value "chad-fa0...3ebdaa4
 
 - [Zveno.ai](https://zveno.ai/docs/cases/opencode)
 - [Speshu.ai](https://speshu.ai/docs/gaidy/opencode)
-- [Router.ai](https://routerai.ru/models) - российское юр.лицо
+- [Router.ai](https://routerai.ru/models) - российское юр.лицо. Особенность в том, что предоставляет доступ не только по API, но и через chat, т.е. можно, например, легко генерировать картинки и видео
 - [Polza.ai](https://polza.ai/) - доступ к российским провайдерам (GigaChat, Yandex) - дорого
 - [Token Factory](https://selectel.ru/services/token-factory/) о Selectel - дорого, но это российский inference
 
